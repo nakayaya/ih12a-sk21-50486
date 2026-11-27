@@ -1,6 +1,7 @@
+# SK21 kadai
 # 要件定義：学校の目安箱
 
-名前（クラス・出席番号・氏名）：＿＿＿＿＿＿＿＿
+名前（クラス・出席番号・氏名）：ih12a233-16-nakayama ayano＿＿＿＿＿＿＿＿
 
 ## 1. 目的と高校生向けの工夫
 
@@ -28,6 +29,5 @@
 | 意見を書く | 「設備・行事・学校生活」から選び、意見を1〜200文字で投稿する | 発展 5 |
 | 意見を保存する | Flask と SQLite で保存し、別の端末からも読めるようにする | 発展 5 |
 
-公開先：Azure App Service  
-サイトのURL：公開後に記入  
+サイトのURL：schoolsuggestionbox-f6a3ctdea4g0fuc4.japaneast-01.azurewebsites.net
 GitHubリポジトリのURL：https://github.com/nakayaya/ih12a-sk21-50486

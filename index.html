@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>学校の目安箱</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/board.js" defer></script>
+</head>
+<body>
+<header><div class="wrap"><strong>✉　学校の目安箱</strong><a href="#feed">みんなの意見</a></div></header>
+<main class="wrap">
+  <section class="hero"><h1>学校の目安箱</h1><p>学校生活で「こうなったらいいな」と思うことを教えてください。</p></section>
+  <div class="columns">
+    <form><h2>意見を書く</h2><label for="category">分野</label>
+      <select id="category" name="category"><option>設備</option><option>行事</option><option>学校生活</option></select>
+      <label for="body">こうしてほしいこと</label>
+      <textarea id="body" name="body" rows="5" maxlength="200" required placeholder="例：図書室の返却箱を入口にも置いてほしい。"></textarea>
+      <small>200文字まで。投稿は誰でも読めます。名前や連絡先は書かないでください。</small>
+      <button>匿名で投稿する</button><p id="result" role="status"></p>
+    </form>
+    <section id="feed"><h2>みんなの意見</h2><p id="state" role="status">読み込み中…</p><div id="posts"></div></section>
+  </div>
+</main>
+</body></html>
